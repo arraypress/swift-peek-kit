@@ -1,5 +1,5 @@
 {
-  "originHash" : "849ed2bea37611cfcaa25b283800cce9bc47900c7e1cea8db495008dd1201838",
+  "originHash" : "ceb39fdccb9357419fc1f651d652cfb70b6397e9f1096cdd00b196dfa8f3b781",
   "pins" : [
     {
       "identity" : "corexlsx",
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/weichsel/ZIPFoundation.git",
       "state" : {
-        "revision" : "22787ffb59de99e5dc1fbfe80b19c97a904ad48d",
-        "version" : "0.9.20"
+        "revision" : "e7048f0569f0ba37df26f8357f560b9d25e9a284",
+        "version" : "0.9.21"
       }
     }
   ],
